@@ -328,6 +328,16 @@ h3{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.15}
 .par-card p{color:#4b3320}
 .par-card .mueble{min-height:0}
 
+/* ---------- Promociones · Publicidad ---------- */
+.promo{background:var(--espresso);color:var(--humo);padding:clamp(4.5rem,12vw,8rem) 0;overflow:clip}
+.promo-head{max-width:40rem;margin-bottom:2.5rem}
+.promo-head>p:not(.nv){margin-top:.8rem;color:rgba(243,230,203,.78)}
+.promo-grid{display:grid;grid-template-columns:1fr;gap:1.2rem}
+.promo-ad{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.promo-fr{overflow:hidden;border-radius:14px;border:1px solid rgba(200,146,47,.45);background:#1b1109;box-shadow:0 18px 40px -20px rgba(0,0,0,.8)}
+.promo-fr img{width:100%;height:auto;transition:transform .8s var(--ease)}
+.promo-ad:hover .promo-fr img{transform:scale(1.03)}
+
 /* ---------- Nivel X · Muro ---------- */
 .muro{background:var(--arena);color:var(--tinta);padding:clamp(4.5rem,12vw,8rem) 0;overflow:clip}
 .muro-head{max-width:40rem;margin-bottom:2.5rem}
@@ -443,6 +453,8 @@ h3{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.15}
 @media (min-width:600px){
   .wall{gap:1rem}.wcol{gap:1rem}
   .ring-stage{height:430px}
+  .promo-grid{grid-template-columns:repeat(3,1fr);gap:1rem}
+  .promo-wide{grid-column:1/-1;width:min(100%,860px);justify-self:center}
 }
 @media (min-width:900px){
   .wrap{padding-inline:2rem}
@@ -491,6 +503,7 @@ h3{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.15}
   .par-grid{grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
   .wall{grid-template-columns:repeat(4,1fr);gap:1.2rem}
   .wcol{gap:1.2rem}
+  .promo-grid{gap:1.6rem}
   .vis-grid{grid-template-columns:5fr 6fr;gap:4rem;align-items:center}
   .map-frame iframe{height:460px}
   .foot-in{grid-template-columns:1fr 1.4fr auto;align-items:center}
