@@ -349,6 +349,7 @@ h3{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.15}
 .tile:hover .tin img{transform:scale(1.07)}
 .a1 .tin{aspect-ratio:4/5}.a2 .tin{aspect-ratio:1}.a3 .tin{aspect-ratio:3/4}.a4 .tin{aspect-ratio:4/3}
 .tile span{display:block;margin-top:.4rem;font-family:var(--f-cin);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--tierra)}
+@media (max-width:768px){.tile span{font-size:.78rem;letter-spacing:.1em;line-height:1.3;margin-top:.5rem}}
 
 /* ---------- Playeras ---------- */
 .playeras{background:var(--jade-noche);color:var(--humo);padding:clamp(4.5rem,12vw,8rem) 0;overflow:clip;background-image:radial-gradient(ellipse at 50% 0%,rgba(46,158,134,.25),transparent 60%)}
